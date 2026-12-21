@@ -1,9 +1,10 @@
-# Presidential SI Challenge 2026 — Backend
+# CrossCheck — Backend
 
-Backend repository for the Presidential SI Challenge 2026 project. Use it for code, documentation, and progress tracking.
+Backend repository for **CrossCheck**, the Presidential SI Challenge 2026 project (Trailblazer Track). Use it for code, documentation, and progress tracking.
 
-- Frontend repository: https://github.com/Matthews12882/presidential-si-challenge-2026-frontend
-- GitHub: https://github.com/Matthews12882/presidential-si-challenge-2026-backend
+- Frontend repository: https://github.com/Matthews12882/crosscheck-frontend
+- Backend repository: https://github.com/Matthews12882/crosscheck-backend
+- Extras (docs, research, mockups): https://github.com/Matthews12882/crosscheck-extras
 
 ## Documentation and progress
 
